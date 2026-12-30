@@ -82,7 +82,7 @@ footer a:hover{color:var(--ink)}
 
 <main class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated 25 November 2026</p>
+  <p class="updated">Last updated 31 December 2026</p>
 
   <p>Vantusk (formerly StaffFlow) is timesheet-to-invoice automation software for staffing firms. This policy explains what data we handle, where it goes, and who else can see it. It is written to describe what the software actually does, rather than to reserve rights we do not use.</p>
 
@@ -116,7 +116,7 @@ footer a:hover{color:var(--ink)}
     <tbody>
       <tr><td>n8n (workflow engine, self-hosted on our Railway infrastructure — not a third-party service)</td><td>Timesheet emails and their attachments</td><td>Runs the workflow that passes a timesheet to the services below</td></tr>
       <tr><td>Microsoft Azure (Document Intelligence)</td><td>Timesheet document contents</td><td>Reads text and tables from images and PDFs. Deleted 24 hours after processing</td></tr>
-      <tr><td>OpenAI</td><td>Timesheet text and tables</td><td>Extracts hours, dates, and labels. Not used for training; may be kept up to 30 days for abuse monitoring, then deleted</td></tr>
+      <tr><td>OpenAI</td><td>The timesheet itself (PDF or photo), the text and tables read from it, and the email's text when the hours are typed in the email</td><td>Extracts hours, dates, and labels. Not used for training; may be kept up to 30 days for abuse monitoring, then deleted</td></tr>
       <tr><td>Microsoft Graph</td><td>Mailbox and OneDrive access, as authorised by the customer</td><td>Receives timesheets, files documents</td></tr>
       <tr><td>Intuit QuickBooks Online</td><td>Invoice data, as authorised by the customer</td><td>Creates invoices and attaches proof</td></tr>
       <tr><td>Railway</td><td>Application hosting, database, and workflow engine</td><td>Runs Vantusk</td></tr>
